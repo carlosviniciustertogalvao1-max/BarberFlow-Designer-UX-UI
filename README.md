@@ -20,7 +20,7 @@ Aqui temos o lado do barbeiro.
 
 E por fim,o projeto feito no base44. 
 
-https://app.base44.com/apps/6b155bfa05bde4d56dd461f8/editor/preview
+https://rampant-barber-flow-book.base44.app/
 
 Abaixo algumas imagens do projeto.
 <img width="1920" height="866" alt="image" src="https://github.com/user-attachments/assets/6040b295-0d1f-4b77-bc00-6d2ede076a81" />
