@@ -22,6 +22,16 @@ E por fim,o projeto feito no base44.
 
 https://app.base44.com/apps/6b155bfa05bde4d56dd461f8/editor/preview
 
+Abaixo algumas imagens do projeto.
+<img width="1920" height="866" alt="image" src="https://github.com/user-attachments/assets/6040b295-0d1f-4b77-bc00-6d2ede076a81" />
+
+<img width="1919" height="864" alt="image" src="https://github.com/user-attachments/assets/547f8be1-2b2d-420a-a12c-be5e1993daab" />
+
+<img width="1919" height="866" alt="image" src="https://github.com/user-attachments/assets/ddec5097-6aef-4bb7-a3e4-a9853739f8f0" />
+
+<img width="1919" height="866" alt="image" src="https://github.com/user-attachments/assets/0286c2ca-b93c-430a-b1e2-87146c3b9966" />
+
+
 Aqui consta como as Heurística de Nielsen foram aplicadas no projeto.
 1. Visibilidade do estado do sistema: cada agendamento carrega um selo de status com cor própria (verde confirmado, azul concluído, vermelho cancelado), a agenda do cliente mostra esqueletos de carregamento enquanto os horários vêm do servidor, o wizard indica "Passo 2 de 3", o menu do barbeiro exibe o contador de avisos não lidos e a home mostra a disponibilidade da semana.
 
